@@ -18,7 +18,7 @@
     "schemas": "node scripts/content-schemas.mjs"
   },
   "dependencies": {
-    "@fontsource/barlow": "^5.3.0",
+    "@fontsource/barlow": "^5.3.1",
     "@fontsource/barlow-condensed": "^5.3.0",
     "@fontsource/jetbrains-mono": "^5.3.0",
     "astro": "^7.3.8",
